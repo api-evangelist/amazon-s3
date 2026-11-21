@@ -1,3 +1,4 @@
+aid: amazon-s3
 name: Amazon S3
 description: Amazon Simple Storage Service (S3) is an object storage service offering industry-leading scalability, data availability, security,
   and performance.
@@ -26,7 +27,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/s3/
