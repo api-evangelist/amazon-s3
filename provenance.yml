@@ -12,65 +12,65 @@ artifacts:
     method: derived
     evidence: declared in the artifact
   arazzo/amazon-s3-abort-multipart-upload-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-archive-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-conditional-download-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-copy-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-create-bucket-put-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-delete-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-empty-and-delete-bucket-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-enable-versioning-put-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-get-or-create-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-list-and-batch-delete-objects-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-move-object-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-multipart-upload-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-paginate-list-objects-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-provision-secure-bucket-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-put-object-list-objects-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-set-bucket-acl-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-set-bucket-cors-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-set-bucket-encryption-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-set-bucket-lifecycle-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-s3-set-bucket-tagging-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   authentication/amazon-s3-authentication.yml:
     method: derived
     evidence: declared in the artifact
@@ -417,8 +417,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-s3-complete-multipart-upload-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-control-access-grants-instance-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -465,398 +465,398 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-s3-copy-object-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-access-grant-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-access-grant-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-access-grants-instance-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-access-point-for-object-lambda-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-bucket-metadata-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-bucket-metadata-table-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-file-system-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-file-system-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-mount-target-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-mount-target-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-multi-region-access-point-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-multi-region-access-point-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-namespace-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-namespace-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-storage-lens-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-table-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-create-table-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-access-point-for-object-lambda-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-access-point-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-access-point-scope-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-analytics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-intelligent-tiering-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-inventory-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-metadata-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-metrics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-ownership-controls-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-bucket-website-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-file-system-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-multi-region-access-point-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-multi-region-access-point-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-namespace-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-storage-lens-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-table-bucket-encryption-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-table-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-table-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-delete-table-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-describe-multi-region-access-point-operation-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-grants-instance-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-for-object-lambda-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-for-object-lambda-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-policy-status-for-object-lambda-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-policy-status-for-object-lambda-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-policy-status-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-policy-status-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-scope-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-access-point-scope-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-analytics-configuration-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-analytics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-intelligent-tiering-configuration-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-intelligent-tiering-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-inventory-configuration-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-inventory-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-metadata-configuration-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-metadata-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-metadata-table-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-metrics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-ownership-controls-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-ownership-controls-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-policy-status-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-website-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-bucket-website-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-data-access-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-file-system-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-mount-target-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-multi-region-access-point-policy-status-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-namespace-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-object-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-storage-lens-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-encryption-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-encryption-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-maintenance-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-maintenance-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-metrics-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-replication-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-storage-class-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-bucket-storage-class-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-encryption-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-encryption-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-maintenance-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-maintenance-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-replication-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-storage-class-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-get-table-storage-class-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-access-grants-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-access-points-for-object-lambda-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-access-points-for-object-lambda-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-analytics-configurations-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-analytics-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-intelligent-tiering-configurations-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-intelligent-tiering-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-inventory-configurations-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-inventory-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-metrics-configurations-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-bucket-metrics-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-file-systems-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-file-systems-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-mount-targets-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-namespaces-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-namespaces-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-storage-lens-groups-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-tables-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-list-tables-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-object-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-s3-put-access-point-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-access-point-scope-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-analytics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-intelligent-tiering-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-inventory-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-metrics-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-ownership-controls-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-bucket-website-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-multi-region-access-point-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-object-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-object-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-bucket-encryption-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-bucket-maintenance-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-bucket-replication-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-bucket-storage-class-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-maintenance-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-put-table-replication-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-rest-access-control-policy-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -927,23 +927,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-s3-s3-control-delete-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-s3-control-get-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-s3-control-put-bucket-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-s3-control-put-bucket-replication-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-s3-tables-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-s3-tables-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-tables-create-table-bucket-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -993,29 +993,29 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-s3-tag-resource-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-untag-resource-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-update-mount-target-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-update-mount-target-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-update-storage-lens-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-s3-upload-part-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-structure/amazon-s3-control-access-grants-instance-structure.json:
     method: unknown
     evidence: no authorship recorded
@@ -1184,6 +1184,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -1248,6 +1251,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-s3-lifecycle.yml:
@@ -1440,6 +1446,9 @@ artifacts:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/amazon-s3-delete-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-s3-encryption-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/amazon-s3-filesystems-api-phrasing-overlay.yaml:
